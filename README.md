@@ -1,6 +1,8 @@
 # ARK-TOOLS 🚀
 ## AI-Assisted Code Consolidation Platform
 
+Maintained by [Philip Regenie](https://crossformdev.com/about.html#philip-regenie). Explore his [software architecture and related projects](https://crossformdev.com/work.html).
+
 **Version**: 2.0.0  
 **Status**: ✅ Production Ready  
 **Architecture**: Agentic Workflows with Specialized AI Agents
